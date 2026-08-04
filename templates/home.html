@@ -1,0 +1,1723 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title> Apple Luxury Store</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/style.css"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <a
+        href="/"
+        class="brand"
+    >
+
+        <span class="apple">
+            
+        </span>
+
+        <span>
+            Apple Store
+        </span>
+
+    </a>
+
+
+    <nav class="nav-links">
+
+        <a href="/">
+            Home
+        </a>
+
+        <a href="#products">
+            iPhone
+        </a>
+
+        <a href="#products">
+            MacBook
+        </a>
+
+        <a href="#products">
+            iPad
+        </a>
+
+        <a href="#products">
+            Watch
+        </a>
+
+        <a href="#products">
+            AirPods
+        </a>
+
+        <a href="#products">
+            Accessories
+        </a>
+
+    </nav>
+
+
+    <div class="nav-actions">
+
+
+        <!-- WISHLIST -->
+
+        <button
+            type="button"
+            class="nav-item wishlist-nav-btn"
+            onclick="showWishlist()"
+        >
+
+            ♡
+
+            <span>
+                Wishlist
+            </span>
+
+            <b id="wishlist-count">
+                0
+            </b>
+
+        </button>
+
+
+        <!-- CART -->
+
+        <button
+            class="cart-btn"
+            onclick="showCart()"
+            type="button"
+        >
+
+            🛍
+
+            <span>
+                Cart
+            </span>
+
+            <b id="cart-count">
+                0
+            </b>
+
+        </button>
+
+
+        <!-- LOGIN -->
+
+        <a
+            href="/login"
+            class="login-btn"
+        >
+
+            Login
+
+        </a>
+
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero">
+
+
+    <div class="hero-bg"></div>
+
+
+    <div class="hero-content">
+
+
+        <div class="eyebrow">
+
+            <span></span>
+
+            THE FUTURE IS HERE
+
+        </div>
+
+
+        <h1>
+
+            Think<br>
+
+            <span>
+                Different.
+            </span>
+
+        </h1>
+
+
+        <p>
+
+            Discover the latest generation of Apple products.
+            Beautifully designed. Exceptionally powerful.
+            Made to change everything.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+
+            <a
+                href="#products"
+                class="primary-btn"
+            >
+
+                Shop Now
+
+                <span>
+                    →
+                </span>
+
+            </a>
+
+
+            <a
+                href="#featured"
+                class="secondary-btn"
+            >
+
+                Explore Collection
+
+            </a>
+
+
+        </div>
+
+
+        <div class="hero-info">
+
+
+            <div>
+
+                <strong>
+                    01
+                </strong>
+
+                <span>
+                    Premium Collection
+                </span>
+
+            </div>
+
+
+            <div>
+
+                <strong>
+                    02
+                </strong>
+
+                <span>
+                    Latest Technology
+                </span>
+
+            </div>
+
+
+            <div>
+
+                <strong>
+                    03
+                </strong>
+
+                <span>
+                    Luxury Experience
+                </span>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- HERO PRODUCT -->
+
+    <div class="hero-product">
+
+
+        <div class="hero-light"></div>
+
+
+        <div class="product-orbit orbit-one"></div>
+
+        <div class="product-orbit orbit-two"></div>
+
+
+
+        <div class="iphone-showcase">
+
+
+            <img
+                id="heroIphone"
+                src="/static/images/iphone-17-pro-max-white.png"
+                alt="iPhone 17 Pro Max"
+                class="hero-img"
+            >
+
+
+            <div class="iphone-colors">
+
+
+                <button
+                    class="color-dot active"
+                    data-image="/static/images/iphone-17-pro-max-white.png"
+                    style="background: #f5f5f5;"
+                    aria-label="White"
+                    type="button"
+                ></button>
+
+
+                <button
+                    class="color-dot"
+                    data-image="/static/images/iphone-17-pro-max-orange.png"
+                    style="background: #f47b35;"
+                    aria-label="Orange"
+                    type="button"
+                ></button>
+
+
+                <button
+                    class="color-dot"
+                    data-image="/static/images/iphone-17-pro-max-blue.png"
+                    style="background: #3d6b9c;"
+                    aria-label="Blue"
+                    type="button"
+                ></button>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="floating-label">
+
+
+            <span>
+                NEW ARRIVAL
+            </span>
+
+
+            <strong>
+                iPhone 17 Pro Max
+            </strong>
+
+
+            <small>
+                Pro. Beyond.
+            </small>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     MARQUEE
+===================================================== -->
+
+<section class="marquee">
+
+    <div class="marquee-track">
+
+        <span>
+             APPLE
+        </span>
+
+        <span>
+            INNOVATION
+        </span>
+
+        <span>
+            DESIGN
+        </span>
+
+        <span>
+            PERFORMANCE
+        </span>
+
+        <span>
+            PREMIUM TECHNOLOGY
+        </span>
+
+        <span>
+             APPLE
+        </span>
+
+        <span>
+            INNOVATION
+        </span>
+
+        <span>
+            DESIGN
+        </span>
+
+        <span>
+            PERFORMANCE
+        </span>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FEATURED
+===================================================== -->
+
+<section
+    class="featured"
+    id="featured"
+>
+
+
+    <div class="section-header">
+
+
+        <div>
+
+
+            <span class="section-tag">
+
+                FEATURED COLLECTION
+
+            </span>
+
+
+            <h2>
+
+                Designed to<br>
+
+                <span>
+                    be unforgettable.
+                </span>
+
+            </h2>
+
+
+        </div>
+
+
+        <p>
+
+            Explore a carefully selected collection of Apple
+            products created to bring performance, elegance
+            and innovation into your everyday life.
+
+        </p>
+
+
+    </div>
+
+
+
+    <div class="feature-grid">
+
+
+        <!-- MACBOOK -->
+
+        <div class="feature-card feature-big">
+
+
+            <div class="feature-text">
+
+
+                <span>
+                    PRO PERFORMANCE
+                </span>
+
+
+                <h3>
+                    MacBook Pro
+                </h3>
+
+
+                <p>
+                    Power that moves at the speed of thought.
+                </p>
+
+
+                <a href="#products">
+                    Explore MacBook →
+                </a>
+
+
+            </div>
+
+
+            <img
+                src="/static/images/macbook-pro.png"
+                alt="MacBook Pro"
+                loading="lazy"
+                onerror="this.src='/static/images/fallback/product.png'"
+            >
+
+
+        </div>
+
+
+
+        <!-- IPAD -->
+
+        <div class="feature-card">
+
+
+            <div class="feature-text">
+
+
+                <span>
+                    CREATIVITY REDEFINED
+                </span>
+
+
+                <h3>
+                    iPad Pro
+                </h3>
+
+
+                <p>
+                    Powerful. Portable. Limitless.
+                </p>
+
+
+                <a href="#products">
+                    Explore iPad →
+                </a>
+
+
+            </div>
+
+
+            <img
+                src="/static/images/ipad-pro.png"
+                alt="iPad Pro"
+                loading="lazy"
+                onerror="this.src='/static/images/fallback/product.png'"
+            >
+
+
+        </div>
+
+
+
+        <!-- AIRPODS -->
+
+        <div class="feature-card">
+
+
+            <div class="feature-text">
+
+
+                <span>
+                    IMMERSIVE SOUND
+                </span>
+
+
+                <h3>
+                    AirPods Pro
+                </h3>
+
+
+                <p>
+                    Sound that surrounds you.
+                </p>
+
+
+                <a href="#products">
+                    Explore AirPods →
+                </a>
+
+
+            </div>
+
+
+            <img
+                src="/static/images/airpods-pro.png"
+                alt="AirPods Pro"
+                loading="lazy"
+                onerror="this.src='/static/images/fallback/product.png'"
+            >
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     PRODUCTS
+===================================================== -->
+
+<section
+    class="products"
+    id="products"
+>
+
+
+    <div class="section-header">
+
+
+        <div>
+
+
+            <span class="section-tag">
+
+                SHOP APPLE
+
+            </span>
+
+
+            <h2>
+
+                Find your<br>
+
+                <span>
+                    perfect device.
+                </span>
+
+            </h2>
+
+
+        </div>
+
+
+        <p>
+
+            Discover the latest Apple products, designed
+            to make every moment more powerful.
+
+        </p>
+
+
+    </div>
+
+
+
+    <!-- CATEGORY FILTER -->
+
+    <div class="category-filter">
+
+
+        <button
+            class="active"
+            onclick="filterProducts('all', this)"
+        >
+
+            All
+
+        </button>
+
+
+        <button
+            onclick="filterProducts('iPhone', this)"
+        >
+
+            iPhone
+
+        </button>
+
+
+        <button
+            onclick="filterProducts('MacBook', this)"
+        >
+
+            MacBook
+
+        </button>
+
+
+        <button
+            onclick="filterProducts('iPad', this)"
+        >
+
+            iPad
+
+        </button>
+
+
+        <button
+            onclick="filterProducts('Watch', this)"
+        >
+
+            Watch
+
+        </button>
+
+
+        <button
+            onclick="filterProducts('AirPods', this)"
+        >
+
+            AirPods
+
+        </button>
+
+
+    </div>
+
+
+
+    <!-- PRODUCT GRID -->
+
+    <div class="product-grid">
+
+
+        {% for product in products %}
+
+
+        <div
+            class="product-card"
+            data-category="{{ product.category }}"
+        >
+
+
+            <div class="product-image">
+
+
+                <span class="new-badge">
+                    NEW
+                </span>
+
+
+                <button
+                    class="wishlist"
+                    onclick="toggleWishlist(this)"
+                    type="button"
+                >
+
+                    ♡
+
+                </button>
+
+
+                <img
+                    src="{{ product.image }}"
+                    alt="{{ product.name }}"
+                    loading="lazy"
+                    onerror="this.onerror=null; this.src='/static/images/fallback/product.png';"
+                >
+
+
+            </div>
+
+
+
+            <div class="product-content">
+
+
+                <span class="product-category">
+
+                    {{ product.category }}
+
+                </span>
+
+
+                <h3>
+
+                    {{ product.name }}
+
+                </h3>
+
+
+                <p>
+
+                    {{ product.description }}
+
+                </p>
+
+
+                <div class="product-bottom">
+
+
+                    <div class="price">
+
+
+                        <small>
+
+                            Starting from
+
+                        </small>
+
+
+                        <strong>
+
+                            ₹{{ "{:,}".format(product.price) }}
+
+                        </strong>
+
+
+                    </div>
+
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('{{ product.name }}')"
+                        type="button"
+                    >
+
+                        Add +
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+        {% endfor %}
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     AI BANNER
+===================================================== -->
+
+<section class="ai-banner">
+
+
+    <div class="ai-glow"></div>
+
+
+    <div class="ai-symbol">
+        ✦
+    </div>
+
+
+    <div class="ai-content">
+
+
+        <span class="section-tag">
+
+            AI POWERED EXPERIENCE
+
+        </span>
+
+
+        <h2>
+
+            Let AI find<br>
+
+            your perfect Apple.
+
+        </h2>
+
+
+        <p>
+
+            Tell us what you need and our smart recommendation
+            system will help you choose the right device.
+
+        </p>
+
+
+    </div>
+
+
+    <button
+        class="ai-btn"
+        onclick="recommend()"
+        type="button"
+    >
+
+        Get Recommendation →
+
+    </button>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     NEWSLETTER
+===================================================== -->
+
+<section class="newsletter">
+
+
+    <div>
+
+
+        <span class="section-tag">
+
+            STAY UPDATED
+
+        </span>
+
+
+        <h2>
+
+            Be the first<br>
+
+            to know.
+
+        </h2>
+
+
+        <p>
+
+            Get the latest Apple news, product launches
+            and exclusive updates.
+
+        </p>
+
+
+    </div>
+
+
+
+    <form
+        class="newsletter-form"
+        onsubmit="subscribe(event)"
+    >
+
+
+        <input
+            type="email"
+            placeholder="Enter your email"
+            required
+        >
+
+
+        <button type="submit">
+
+            Subscribe
+
+        </button>
+
+
+    </form>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+
+    <div class="footer-grid">
+
+
+        <div class="footer-brand">
+
+
+            <h3>
+
+                <span>
+                    
+                </span>
+
+                Apple Store
+
+            </h3>
+
+
+            <p>
+
+                Premium technology.
+                Extraordinary experience.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div>
+
+
+            <h4>
+                Products
+            </h4>
+
+
+            <a href="#products">
+                iPhone
+            </a>
+
+
+            <a href="#products">
+                MacBook
+            </a>
+
+
+            <a href="#products">
+                iPad
+            </a>
+
+
+            <a href="#products">
+                AirPods
+            </a>
+
+
+            <a href="#products">
+                Watch
+            </a>
+
+
+        </div>
+
+
+
+        <div>
+
+
+            <h4>
+                Shopping
+            </h4>
+
+
+            <a href="#products">
+                Shop All
+            </a>
+
+
+            <a href="#featured">
+                Collections
+            </a>
+
+
+            <a href="#">
+                Wishlist
+            </a>
+
+
+            <a href="#">
+                Cart
+            </a>
+
+
+        </div>
+
+
+
+        <div>
+
+
+            <h4>
+                Support
+            </h4>
+
+
+            <a href="#">
+                Help Center
+            </a>
+
+
+            <a href="#">
+                Shipping
+            </a>
+
+
+            <a href="#">
+                Returns
+            </a>
+
+
+            <a href="#">
+                Warranty
+            </a>
+
+
+        </div>
+
+
+
+        <div>
+
+
+            <h4>
+                Company
+            </h4>
+
+
+            <a href="#">
+                About
+            </a>
+
+
+            <a href="#">
+                Privacy
+            </a>
+
+
+            <a href="#">
+                Terms
+            </a>
+
+
+            <a href="#">
+                Contact
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="footer-bottom">
+
+
+        <span>
+
+            © 2026 Apple Luxury Store
+
+        </span>
+
+
+        <span>
+
+            Crafted for the future.
+
+        </span>
+
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- =====================================================
+     CART TOAST
+===================================================== -->
+
+<div
+    class="toast"
+    id="toast"
+>
+
+
+    <div class="toast-icon">
+
+        ✓
+
+    </div>
+
+
+    <div>
+
+
+        <strong>
+
+            Added to cart
+
+        </strong>
+
+
+        <span id="toast-product">
+
+            Product
+
+        </span>
+
+
+    </div>
+
+
+</div>
+
+
+
+<!-- =====================================================
+     IPHONE COLOR ANIMATION
+===================================================== -->
+
+<script>
+
+const heroIphone =
+    document.getElementById(
+        "heroIphone"
+    );
+
+
+const colorDots =
+    document.querySelectorAll(
+        ".color-dot"
+    );
+
+
+let currentColor = 0;
+
+
+const iphoneColors = [
+
+    "/static/images/iphone-17-pro-max-white.png",
+
+    "/static/images/iphone-17-pro-max-orange.png",
+
+    "/static/images/iphone-17-pro-max-blue.png"
+
+];
+
+
+function changeIphoneColor(
+    index
+) {
+
+
+    currentColor =
+        index;
+
+
+    heroIphone.style.opacity =
+        "0";
+
+
+    setTimeout(
+        () => {
+
+
+            heroIphone.src =
+                iphoneColors[index];
+
+
+            heroIphone.style.opacity =
+                "1";
+
+
+        },
+        250
+    );
+
+
+    colorDots.forEach(
+        dot => {
+
+
+            dot.classList.remove(
+                "active"
+            );
+
+
+        }
+    );
+
+
+    colorDots[index].classList.add(
+        "active"
+    );
+
+
+}
+
+
+colorDots.forEach(
+    (
+        dot,
+        index
+    ) => {
+
+
+        dot.addEventListener(
+            "click",
+            () => {
+
+
+                changeIphoneColor(
+                    index
+                );
+
+
+            }
+        );
+
+
+    }
+);
+
+
+setInterval(
+    () => {
+
+
+        currentColor =
+            (
+                currentColor + 1
+            ) %
+            iphoneColors.length;
+
+
+        changeIphoneColor(
+            currentColor
+        );
+
+
+    },
+    3000
+);
+
+</script>
+
+
+
+<!-- =====================================================
+     MAIN JAVASCRIPT
+===================================================== -->
+
+<script src="/static/js/script.js"></script>
+
+
+
+<!-- =====================================================
+     CART DRAWER
+===================================================== -->
+
+<div
+    class="cart-overlay"
+    id="cart-overlay"
+    onclick="closeCart()"
+></div>
+
+
+<aside
+    class="cart-drawer"
+    id="cart-drawer"
+>
+
+
+    <div class="cart-header">
+
+
+        <div>
+
+
+            <span class="section-tag">
+
+                YOUR BAG
+
+            </span>
+
+
+            <h2>
+
+                Your Cart
+
+            </h2>
+
+
+        </div>
+
+
+        <button
+            class="cart-close"
+            onclick="closeCart()"
+            type="button"
+        >
+
+            ×
+
+        </button>
+
+
+    </div>
+
+
+
+    <!-- CART ITEMS -->
+
+    <div
+        class="cart-items"
+        id="cart-items"
+    >
+
+
+        <div
+            class="empty-cart"
+            id="empty-cart"
+        >
+
+
+            <div class="empty-cart-icon">
+
+                🛍
+
+            </div>
+
+
+            <h3>
+
+                Your cart is empty
+
+            </h3>
+
+
+            <p>
+
+                Discover something beautiful
+                for your everyday.
+
+            </p>
+
+
+            <button
+                type="button"
+                onclick="closeCart(); document.getElementById('products').scrollIntoView({behavior:'smooth'})"
+            >
+
+                Start Shopping →
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- CART SUMMARY -->
+
+    <div
+        class="cart-summary"
+        id="cart-summary"
+    >
+
+
+        <div class="summary-row">
+
+
+            <span>
+
+                Subtotal
+
+            </span>
+
+
+            <strong id="cart-total">
+
+                ₹0
+
+            </strong>
+
+
+        </div>
+
+
+        <button
+            class="checkout-btn"
+            onclick="goToCheckout()"
+            type="button"
+        >
+
+            Proceed to Checkout →
+
+        </button>
+
+
+    </div>
+
+
+
+    <!-- RECOMMENDATIONS -->
+
+    <section
+        class="cart-recommendations"
+        id="cart-recommendations"
+    >
+
+
+        <div class="recommendation-header">
+
+
+            <span class="section-tag">
+
+                JUST FOR YOU
+
+            </span>
+
+
+            <h3>
+
+                You May Also Like
+
+            </h3>
+
+
+            <p>
+
+                Complete your Apple experience.
+
+            </p>
+
+
+        </div>
+
+
+        <div
+            class="recommendation-grid"
+            id="recommendation-grid"
+        ></div>
+
+
+    </section>
+
+
+</aside>
+
+
+
+<!-- =====================================================
+     WISHLIST DRAWER
+===================================================== -->
+
+<div
+    class="wishlist-overlay"
+    id="wishlist-overlay"
+    onclick="closeWishlist()"
+></div>
+
+
+<aside
+    class="wishlist-drawer"
+    id="wishlist-drawer"
+>
+
+
+    <div class="wishlist-header">
+
+
+        <div>
+
+
+            <span class="section-tag">
+
+                YOUR SAVED ITEMS
+
+            </span>
+
+
+            <h2>
+
+                Wishlist
+
+            </h2>
+
+
+        </div>
+
+
+        <button
+            type="button"
+            class="wishlist-close"
+            onclick="closeWishlist()"
+        >
+
+            ×
+
+        </button>
+
+
+    </div>
+
+
+    <div
+        class="wishlist-items"
+        id="wishlist-items"
+    ></div>
+
+
+</aside>
+
+
+
+<!-- =====================================================
+     FLOATING AI CHAT BUTTON
+     ONLY ONE AI BUTTON
+===================================================== -->
+
+<button
+    class="ai-chat-button"
+    onclick="toggleChatbot()"
+    type="button"
+    aria-label="Open AI Shopping Assistant"
+>
+
+    ✦
+
+    <span>
+        AI
+    </span>
+
+</button>
+
+
+
+<!-- =====================================================
+     CHATBOT JAVASCRIPT
+     ONLY ONE SCRIPT
+===================================================== -->
+
+<script src="/static/js/chatbot.js"></script>
+
+<!-- ================= AI CHATBOT ================= -->
+
+<div id="chatbot-window" class="chatbot-window">
+
+   <div class="chatbot-header">
+
+    <div>
+        <strong> Apple AI</strong>
+        <small>Smart Shopping Assistant</small>
+    </div>
+
+    <div class="chatbot-header-actions">
+
+        <button
+            type="button"
+            class="new-chat-btn"
+            onclick="newChat()"
+        >
+            ＋ 
+        </button>
+
+        <button
+            type="button"
+            class="chat-close-btn"
+            onclick="toggleChatbot()"
+        >
+            ×
+        </button>
+
+    </div>
+
+</div>
+
+
+    <div
+        id="chatbot-messages"
+        class="chatbot-messages"
+    >
+
+        <div class="bot-message">
+            Hi! 👋 I'm your Apple AI Assistant.
+            <br><br>
+            Ask me about any product, compare two products,
+            or tell me what you're looking for.
+        </div>
+
+    </div>
+
+
+    <div class="chatbot-input-area">
+
+        <input
+            type="text"
+            id="chatbot-input"
+            placeholder="Ask about Apple products..."
+            onkeydown="if(event.key === 'Enter') sendChatMessage()"
+        >
+
+        <button
+            type="button"
+            onclick="sendChatMessage()"
+        >
+            ↑
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- FLOATING AI BUTTON -->
+
+<button
+    id="floating-ai-button"
+    class="floating-ai-button"
+    onclick="toggleChatbot()"
+    type="button"
+>
+    ✦
+</button>
+
+
+<script src="/static/js/chatbot.js"></script>
+</body>
+
+</html>

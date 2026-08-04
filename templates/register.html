@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Create Account | Apple Store</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/style.css"
+    >
+
+</head>
+
+
+<body class="auth-page">
+
+
+<header class="auth-navbar">
+
+    <a
+        href="/"
+        class="auth-brand"
+    >
+
+        <span></span>
+
+        <strong>
+            Apple Store
+        </strong>
+
+    </a>
+
+
+    <a
+        href="/login"
+        class="back-home"
+    >
+
+        ← Sign In
+
+    </a>
+
+</header>
+
+
+
+<main class="auth-container">
+
+
+    <div class="auth-card">
+
+
+        <div class="auth-icon">
+            
+        </div>
+
+
+        <span class="auth-tag">
+            JOIN APPLE STORE
+        </span>
+
+
+        <h1>
+            Create your account
+        </h1>
+
+
+        <p class="auth-description">
+
+            Create an account to save your
+            wishlist and enjoy a better shopping
+            experience.
+
+        </p>
+
+
+
+        <form
+            action="/register"
+            method="POST"
+            class="auth-form"
+        >
+
+
+            <div class="auth-input">
+
+                <label>
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+            </div>
+
+
+
+            <div class="auth-input">
+
+                <label>
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+            </div>
+
+
+
+            <div class="auth-input">
+
+                <label>
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Create a password"
+                    required
+                >
+
+            </div>
+
+
+
+            <button
+                type="submit"
+                class="auth-submit"
+            >
+
+                Create Account
+
+                <span>
+                    →
+                </span>
+
+            </button>
+
+
+        </form>
+
+
+
+        <div class="auth-footer">
+
+            <span>
+                Already have an account?
+            </span>
+
+            <a href="/login">
+
+                Sign In
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+</main>
+
+
+
+<footer class="auth-footer-bottom">
+
+    © 2026 Apple Luxury Store
+
+</footer>
+
+
+</body>
+
+</html>

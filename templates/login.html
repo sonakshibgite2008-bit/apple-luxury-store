@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Login | Apple Store</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/style.css"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+
+<body class="auth-page">
+
+
+<!-- ================= AUTH NAVBAR ================= -->
+
+<header class="auth-navbar">
+
+    <a
+        href="/"
+        class="auth-brand"
+    >
+
+        <span></span>
+
+        <strong>
+            Apple Store
+        </strong>
+
+    </a>
+
+
+    <a
+        href="/"
+        class="back-home"
+    >
+
+        ← Back to Store
+
+    </a>
+
+</header>
+
+
+
+<!-- ================= LOGIN ================= -->
+
+<main class="auth-container">
+
+
+    <div class="auth-card">
+
+
+        <!-- ICON -->
+
+        <div class="auth-icon">
+
+            
+
+        </div>
+
+
+        <!-- TITLE -->
+
+        <span class="auth-tag">
+
+            WELCOME BACK
+
+        </span>
+
+
+        <h1>
+
+            Sign in to Apple Store
+
+        </h1>
+
+
+        <p class="auth-description">
+
+            Sign in to continue shopping and
+            access your wishlist.
+
+        </p>
+
+
+
+        <!-- LOGIN FORM -->
+
+        <form
+            action="/login"
+            method="POST"
+            class="auth-form"
+        >
+
+
+            <div class="auth-input">
+
+                <label>
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+            </div>
+
+
+
+            <div class="auth-input">
+
+                <label>
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+            </div>
+
+
+
+            <button
+                type="submit"
+                class="auth-submit"
+            >
+
+                Sign In
+
+                <span>
+                    →
+                </span>
+
+            </button>
+
+
+        </form>
+
+
+
+        <!-- REGISTER -->
+
+        <div class="auth-footer">
+
+            <span>
+                Don't have an account?
+            </span>
+
+            <a href="/register">
+
+                Create Account
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+</main>
+
+
+
+<footer class="auth-footer-bottom">
+
+    © 2026 Apple Luxury Store
+
+</footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "iPhone 17 Pro",
+        "category": "iPhone",
+        "price": 134900,
+        "description": "The ultimate iPhone with a powerful Pro camera system.",
+        "image": "/static/images/iphone-17-pro.png"
+    },
+    {
+        "id": 2,
+        "name": "MacBook Pro",
+        "category": "MacBook",
+        "price": 169900,
+        "description": "Powerful performance in a premium Apple laptop.",
+        "image": "/static/images/macbook-pro.png"
+    },
+    {
+        "id": 3,
+        "name": "iPad Pro",
+        "category": "iPad",
+        "price": 99900,
+        "description": "A powerful iPad designed for creativity and productivity.",
+        "image": "/static/images/ipad-pro.png"
+    },
+    {
+        "id": 4,
+        "name": "Apple Watch",
+        "category": "Watch",
+        "price": 49900,
+        "description": "Advanced health and fitness features on your wrist.",
+        "image": "/static/images/apple-watch.png"
+    },
+    {
+        "id": 5,
+        "name": "AirPods Pro",
+        "category": "AirPods",
+        "price": 24900,
+        "description": "Immersive sound with active noise cancellation.",
+        "image": "/static/images/airpods-pro.png"
+    }
+]

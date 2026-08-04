@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        {% block title %}Apple Store{% endblock %}
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/style.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- ============================= -->
+    <!-- NAVBAR -->
+    <!-- ============================= -->
+
+    <header class="apple-navbar">
+
+
+        <!-- LEFT SIDE -->
+
+        <a
+            href="/"
+            class="apple-brand"
+        >
+
+            <span class="apple-logo">
+                
+            </span>
+
+            <span class="store-name">
+                Apple Store
+            </span>
+
+        </a>
+
+
+        <!-- CENTER -->
+
+        <nav class="main-nav">
+
+            <a
+                href="/"
+                class="nav-item active"
+            >
+                Home
+            </a>
+
+            <a
+                href="#iphone"
+                class="nav-item"
+            >
+                iPhone
+            </a>
+
+            <a
+                href="#ipad"
+                class="nav-item"
+            >
+                iPad
+            </a>
+
+            <a
+                href="#macbook"
+                class="nav-item"
+            >
+                MacBook
+            </a>
+
+            <a
+                href="#airpods"
+                class="nav-item"
+            >
+                AirPods
+            </a>
+
+            <a
+                href="#watch"
+                class="nav-item"
+            >
+                Watch
+            </a>
+
+            <a
+                href="#accessories"
+                class="nav-item"
+            >
+                Accessories
+            </a>
+
+        </nav>
+
+
+        <!-- RIGHT SIDE -->
+
+        <div class="nav-actions">
+
+
+            <!-- WISHLIST -->
+
+            <a
+                href="#"
+                class="nav-action"
+            >
+
+                <span class="action-icon">
+                    ♡
+                </span>
+
+                <span>
+                    Wishlist
+                </span>
+
+            </a>
+
+
+            <!-- CART -->
+
+            <a
+                href="#"
+                class="nav-action"
+            >
+
+                <span class="action-icon">
+                    🛒
+                </span>
+
+                <span>
+                    Cart
+                </span>
+
+                <span
+                    class="cart-count"
+                    id="cart-count"
+                >
+                    0
+                </span>
+
+            </a>
+
+
+            <!-- LOGIN -->
+
+            <a
+                href="#"
+                class="login-button"
+            >
+                Login
+            </a>
+
+
+        </div>
+
+    </header>
+
+
+    <!-- ============================= -->
+    <!-- PAGE CONTENT -->
+    <!-- ============================= -->
+
+    {% block content %}
+    {% endblock %}
+
+
+    <script
+        src="/static/js/script.js"
+    ></script>
+
+</body>
+
+</html>
